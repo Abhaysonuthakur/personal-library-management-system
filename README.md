@@ -114,7 +114,7 @@ PersonalLibraryManagement/
 - Select option 9
 - View total, available, and issued book counts
 
-#### **0. Exit**
+#### **10. Exit**
 - Select option 0 to exit the application
 
 ## Sample Usage Workflow
